@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/bookshelf-app/static/css/main.4f203fa2.css",
+    "main.js": "/bookshelf-app/static/js/main.cf1b926c.js",
+    "static/js/453.527efc02.chunk.js": "/bookshelf-app/static/js/453.527efc02.chunk.js",
+    "static/media/photo-1521587760476-6c12a4b040da.jpg": "/bookshelf-app/static/media/photo-1521587760476-6c12a4b040da.4bb126474500ce1a826c.jpg",
+    "index.html": "/bookshelf-app/index.html",
+    "main.4f203fa2.css.map": "/bookshelf-app/static/css/main.4f203fa2.css.map",
+    "main.cf1b926c.js.map": "/bookshelf-app/static/js/main.cf1b926c.js.map",
+    "453.527efc02.chunk.js.map": "/bookshelf-app/static/js/453.527efc02.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f203fa2.css",
+    "static/js/main.cf1b926c.js"
+  ]
+}
