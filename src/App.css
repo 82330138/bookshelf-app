@@ -1,0 +1,16 @@
+.hero-section {
+  min-height: 60vh;
+  background: linear-gradient(135deg, #1f2933, #3d4a57);
+  padding: 40px 20px;
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: 45vh;
+    padding: 24px 12px;
+  }
+}
+
+.navbar-brand img {
+  object-fit: contain;
+}
